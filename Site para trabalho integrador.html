@@ -1,0 +1,368 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Projeto Educação Sustentável</title>
+    <style>
+        :root {
+            --primary-color: #2ecc71;
+            --secondary-color: #3498db;
+            --accent-color: #f1c40f;
+            --dark-color: #2c3e50;
+            --light-color: #ecf0f1;
+        }
+        
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        
+        body {
+            background-color: #f9f9f9;
+            color: #333;
+            line-height: 1.6;
+        }
+        
+        header {
+            background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+            color: white;
+            padding: 2rem 0;
+            text-align: center;
+        }
+        
+        .container {
+            width: 90%;
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 15px;
+        }
+        
+        nav {
+            background-color: var(--dark-color);
+            padding: 1rem 0;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+        }
+        
+        nav ul {
+            display: flex;
+            justify-content: center;
+            list-style: none;
+        }
+        
+        nav ul li {
+            margin: 0 15px;
+        }
+        
+        nav ul li a {
+            color: white;
+            text-decoration: none;
+            font-weight: 500;
+            transition: color 0.3s;
+        }
+        
+        nav ul li a:hover {
+            color: var(--accent-color);
+        }
+        
+        section {
+            padding: 4rem 0;
+        }
+        
+        h1, h2, h3 {
+            margin-bottom: 1.5rem;
+            color: var(--dark-color);
+        }
+        
+        h1 {
+            font-size: 2.8rem;
+            margin-bottom: 1rem;
+        }
+        
+        h2 {
+            font-size: 2.2rem;
+            color: var(--secondary-color);
+            border-left: 5px solid var(--primary-color);
+            padding-left: 15px;
+        }
+        
+        h3 {
+            font-size: 1.5rem;
+            color: var(--primary-color);
+        }
+        
+        p {
+            margin-bottom: 1.5rem;
+            font-size: 1.1rem;
+        }
+        
+        .hero {
+            text-align: center;
+            padding: 4rem 0;
+            background-color: var(--light-color);
+        }
+        
+        .btn {
+            display: inline-block;
+            background-color: var(--accent-color);
+            color: var(--dark-color);
+            padding: 12px 25px;
+            border-radius: 5px;
+            text-decoration: none;
+            font-weight: bold;
+            margin-top: 1rem;
+            transition: background-color 0.3s, transform 0.3s;
+        }
+        
+        .btn:hover {
+            background-color: #e67e22;
+            transform: translateY(-3px);
+        }
+        
+        .card-container {
+            display: flex;
+            flex-wrap: wrap;
+            justify-content: space-between;
+            gap: 20px;
+            margin-top: 2rem;
+        }
+        
+        .card {
+            flex: 1 1 300px;
+            background-color: white;
+            border-radius: 8px;
+            padding: 25px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+            transition: transform 0.3s;
+        }
+        
+        .card:hover {
+            transform: translateY(-10px);
+        }
+        
+        .card h3 {
+            color: var(--secondary-color);
+        }
+        
+        .card-icon {
+            font-size: 2.5rem;
+            color: var(--primary-color);
+            margin-bottom: 1rem;
+        }
+        
+        .phase {
+            margin-bottom: 2.5rem;
+        }
+        
+        .phase h3 {
+            display: flex;
+            align-items: center;
+        }
+        
+        .phase-number {
+            background-color: var(--primary-color);
+            color: white;
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            margin-right: 15px;
+        }
+        
+        .results {
+            background-color: var(--light-color);
+            padding: 3rem;
+            border-radius: 8px;
+            margin-top: 2rem;
+        }
+        
+        footer {
+            background-color: var(--dark-color);
+            color: white;
+            text-align: center;
+            padding: 2rem 0;
+            margin-top: 3rem;
+        }
+        
+        @media (max-width: 768px) {
+            nav ul {
+                flex-direction: column;
+                align-items: center;
+            }
+            
+            nav ul li {
+                margin: 5px 0;
+            }
+            
+            .card-container {
+                flex-direction: column;
+            }
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="container">
+            <h1>Projeto Educação Sustentável</h1>
+            <p>Unindo tecnologia, educação e sustentabilidade para um futuro melhor</p>
+        </div>
+    </header>
+    
+    <nav>
+        <ul>
+            <li><a href="#sobre">Sobre</a></li>
+            <li><a href="#objetivos">Objetivos</a></li>
+            <li><a href="#metodologia">Metodologia</a></li>
+            <li><a href="#resultados">Resultados</a></li>
+        </ul>
+    </nav>
+    
+    <section class="hero">
+        <div class="container">
+            <h2>Transformando lixo eletrônico em oportunidade de aprendizado</h2>
+            <p>Uma iniciativa que promove educação de qualidade e conscientização ambiental através da reutilização de materiais eletrônicos</p>
+            <a href="#sobre" class="btn">Conheça o projeto</a>
+        </div>
+    </section>
+    
+    <section id="sobre">
+        <div class="container">
+            <h2>Sobre o Projeto</h2>
+            <p>O Projeto Educação Sustentável é uma iniciativa inovadora que busca enfrentar dois grandes desafios contemporâneos: o descarte inadequado de resíduos eletrônicos e o acesso limitado a recursos educacionais de qualidade.</p>
+            
+            <p>Através da criação de dispositivos eletrônicos educativos construídos com materiais reaproveitados, o projeto promove uma solução integrada que contribui para a redução do lixo eletrônico (ODS 12) e amplia as oportunidades de aprendizagem significativa em comunidades com poucos recursos (ODS 4).</p>
+            
+            <div class="card-container">
+                <div class="card">
+                    <div class="card-icon">♻️</div>
+                    <h3>Sustentabilidade</h3>
+                    <p>Promovemos o reaproveitamento de componentes eletrônicos que seriam descartados, reduzindo o impacto ambiental.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">📚</div>
+                    <h3>Educação</h3>
+                    <p>Facilitamos o acesso a conteúdos educacionais interativos através de dispositivos construídos com materiais reutilizados.</p>
+                </div>
+                
+                <div class="card">
+                    <div class="card-icon">👨‍👩‍👧‍👦</div>
+                    <h3>Comunidade</h3>
+                    <p>Atuamos diretamente com famílias da comunidade urbana de Barra Mansa, promovendo inclusão social e digital.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="objetivos">
+        <div class="container">
+            <h2>Objetivos</h2>
+            
+            <h3>Objetivo Geral</h3>
+            <p>Promover a educação de qualidade e a conscientização ambiental por meio da criação e utilização de um dispositivo eletrônico educativo, construído com materiais reaproveitados, incentivando o aprendizado acessível e o consumo responsável de recursos tecnológicos.</p>
+            
+            <h3>Objetivos Específicos</h3>
+            <div class="card-container">
+                <div class="card">
+                    <h3>1. Montagem Criativa</h3>
+                    <p>Ensinar a montagem de dispositivos com materiais reaproveitados, demonstrando na prática como é possível criar tecnologia a partir do que seria descartado.</p>
+                </div>
+                
+                <div class="card">
+                    <h3>2. Conscientização Ambiental</h3>
+                    <p>Promover a conscientização sobre o descarte correto de eletrônicos, mostrando os impactos negativos do descarte inadequado e as vantagens da reutilização.</p>
+                </div>
+                
+                <div class="card">
+                    <h3>3. Acesso à Educação</h3>
+                    <p>Facilitar o acesso a conteúdos educacionais interativos, utilizando os dispositivos construídos como ferramentas de aprendizado acessível.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="metodologia">
+        <div class="container">
+            <h2>Metodologia</h2>
+            <p>O projeto foi desenvolvido em três fases principais, garantindo uma abordagem completa desde o diagnóstico até a avaliação dos resultados.</p>
+            
+            <div class="phase">
+                <h3><span class="phase-number">1</span> Diagnóstico</h3>
+                <p>Realizamos um levantamento dos pontos de conscientização da comunidade sobre os ODS 4 (Educação de Qualidade) e 12 (Consumo e Produção Responsáveis). Esta fase nos permitiu entender o conhecimento prévio da comunidade e adaptar as atividades às suas necessidades.</p>
+            </div>
+            
+            <div class="phase">
+                <h3><span class="phase-number">2</span> Implementação</h3>
+                <p>Realização de oficinas em escolas e comunidades para montagem de dispositivos com peças reaproveitadas. Estas oficinas combinaram teoria sobre descarte correto de eletrônicos com a prática de construção e uso do dispositivo para acesso a conteúdos educativos. Contamos com parcerias para suporte e materiais.</p>
+            </div>
+            
+            <div class="phase">
+                <h3><span class="phase-number">3</span> Monitoramento e Avaliação</h3>
+                <p>Acompanhamos o aumento de pessoas interessadas em saber sobre o tema e avaliamos os resultados obtidos através de feedback dos participantes e análise do impacto gerado na comunidade.</p>
+            </div>
+            
+            <h3>Cronograma</h3>
+            <div class="card-container">
+                <div class="card">
+                    <h3>1ª Fase</h3>
+                    <p>Apresentação do projeto e levantamento de dados junto à comunidade.</p>
+                </div>
+                
+                <div class="card">
+                    <h3>2ª Fase</h3>
+                    <p>Implementação do sistema de reciclagem e realização das oficinas educativas.</p>
+                </div>
+                
+                <div class="card">
+                    <h3>3ª Fase</h3>
+                    <p>Avaliação inicial dos resultados e continuidade das ações de conscientização.</p>
+                </div>
+                
+                <div class="card">
+                    <h3>4ª Fase</h3>
+                    <p>Análise final e compilação dos resultados obtidos com o projeto.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+    <section id="resultados">
+        <div class="container">
+            <h2>Resultados Obtidos</h2>
+            
+            <div class="results">
+                <h3>Público Atendido</h3>
+                <p>O projeto atendeu diretamente 5 famílias da comunidade urbana de Barra Mansa, impactando aproximadamente 15 pessoas.</p>
+                
+                <h3>Conquistas</h3>
+                <ul>
+                    <li>Participantes aprenderam a montar dispositivos com materiais reaproveitados</li>
+                    <li>Aumento da consciência sobre descarte correto de eletrônicos</li>
+                    <li>Acesso facilitado a conteúdos educativos através dos dispositivos construídos</li>
+                    <li>Promoção do aprendizado contínuo e sustentabilidade na comunidade</li>
+                    <li>Redução no descarte inadequado de resíduos eletrônicos</li>
+                </ul>
+                
+                <h3>Desafios e Superação</h3>
+                <p>O projeto apresentou desafios significativos, pois muitas famílias tinham condições de mudar sua rotina, preocupadas com o aumento de trabalho que isso poderia acarretar. Contudo, foi necessário reunir essas famílias para mostrar os benefícios da conscientização de todos sobre a importância do descarte correto e do reaproveitamento de materiais eletrônicos.</p>
+                
+                <h3>Impacto na Comunidade</h3>
+                <p>O projeto foi recebido com entusiasmo pela comunidade, resultando na montagem de dispositivos funcionais, maior acesso a conteúdos educativos e uma redução perceptível no descarte inadequado de resíduos eletrônicos. Esta iniciativa fortaleceu a conscientização ambiental e demonstrou como ações locais podem gerar impactos positivos significativos.</p>
+            </div>
+        </div>
+    </section>
+    
+    <footer>
+        <div class="container">
+            <p>Projeto Educação Sustentável - Promovendo educação de qualidade e conscientização ambiental</p>
+            <p>Barra Mansa - RJ</p>
+        </div>
+    </footer>
+</body>
+</html>
